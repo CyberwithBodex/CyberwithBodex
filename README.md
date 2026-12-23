@@ -26,4 +26,3 @@ Aspiring **SOC Analyst** focused on defensive cybersecurity, threat detection, a
 
 
 
-
