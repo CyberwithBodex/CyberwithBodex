@@ -15,7 +15,7 @@ Aspiring **SOC Analyst** focused on defensive cybersecurity, threat detection, a
 ### 🚀 Featured Projects
 | Project | Focus | Tools Used |
 | :--- | :--- | :--- |
-| **[Suricata IDS/IPS Network Defense Lab](https://github.com/YOUR-USERNAME/suricata-ids-ips-lab)** | Detecting and preventing simulated port scans and DDoS traffic in a virtualized lab | Suricata, Kali Linux, hping3, Nmap |
+| **[Suricata IDS/IPS Network Defense Lab](https://github.com/CyberwithBodex/Suricata_IDS-IPS_Lab)** | Detecting and preventing simulated port scans and DDoS traffic in a virtualized lab | Suricata, Kali Linux, hping3, Nmap |
 | **[NAT Overload (PAT) Lab](https://github.com/YOUR-USERNAME/cisco-nat-overload-lab)** | Configuring private-to-public address translation for internal network access | Cisco Packet Tracer|
 | **[FTP Server Hardening Lab](https://github.com/YOUR-USERNAME/ftp-hardening-fail2ban-lab)** | Securing `vsftpd` and blocking brute-force attacks automatically | Linux, vsftpd, UFW, Fail2Ban |
 | **[Enterprise 4-VLAN Network Topology](https://github.com/YOUR-USERNAME/vlan-network-topology)** | Segmenting Admin, IT, HR, and Production traffic across switches | Cisco Packet Tracer |
